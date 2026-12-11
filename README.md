@@ -199,7 +199,7 @@ cd client && npm run build
 ## 🧪 Test Credentials
 
 After seeding:
-- **Admin:** `admin@rewear.com` / `admin123`
+- **Admin:** `admin@rewear.com` / `abhishek2003`
 - **Razorpay test card:** `4111 1111 1111 1111` · Any future expiry · CVV `123`
 
 ---
