@@ -12,7 +12,7 @@ mongoose.connect(process.env.MONGO_URI).then(async () => {
   await User.create({
     name:     'ReWear Admin',
     email:    'admin@rewear.com',
-    password: 'Admin@1234',
+    password: 'Adminpassword',
     role:     'admin',
   });
 
